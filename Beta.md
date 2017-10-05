@@ -1,6 +1,3 @@
-# Beta
-
-
 ## English
 I am always looking for people to test the beta version of this app. In order to get access please do the following:
 
