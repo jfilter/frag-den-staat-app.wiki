@@ -1,11 +1,11 @@
 ## English
 I am always looking for people to test the beta version of this app. In order to get access please do the following:
 
-* Android: Please sign up on [HockeyApp](https://rink.hockeyapp.net/recruit/dfeb3c49543b4bafa5e2b6ba37641e63)
-* iOS: Write me an email with your Apple ID to hi@jfilter.de
+* Android: Get beta releases on the [Play Store](https://play.google.com/store/apps/details?id=de.fragdenstaat.app)
+* iOS: Write me an email to hi@jfilter.de
 
 ## Deutsch
 Ich bin immer auf der Suche nach Personen, die die Beta-Version dieser App testen. Geh' bitte folgendermaßen vor, um Zugang zu erhalten:
 
-* Android: Meld' dich auf [HockeyApp](https://rink.hockeyapp.net/recruit/dfeb3c49543b4bafa5e2b6ba37641e63) an
-* iOS: Schreib' mir eine Email mit deiner Apple ID an hi@jfilter.de
+* Android: Hol dir die Beta-Versionen im [Play Store](https://play.google.com/store/apps/details?id=de.fragdenstaat.app)
+* iOS: Schreib' mir eine Email an hi@jfilter.de
